@@ -1,0 +1,15 @@
+{
+  "migration_id": "2bde190fe239",
+  "file_name": "Sales_Report 3 (1).xml",
+  "uploaded_at": "2026-08-06T18:25:48.248903+00:00",
+  "status": "complete",
+  "report_layout_override": null,
+  "exports": [
+    {
+      "file_name": "2bde190fe239_Sales_Report.zip",
+      "size_bytes": 10612,
+      "created_at": "2026-08-06T18:34:46.009191+00:00",
+      "blob_url": null
+    }
+  ]
+}

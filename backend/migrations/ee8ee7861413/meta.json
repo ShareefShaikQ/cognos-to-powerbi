@@ -1,0 +1,17 @@
+{
+  "migration_id": "ee8ee7861413",
+  "file_name": "Sales_Report 3 (1).xml",
+  "uploaded_at": "2026-08-06T19:03:55.986620+00:00",
+  "status": "complete",
+  "report_layout_override": {
+    "additionalProp1": {}
+  },
+  "exports": [
+    {
+      "file_name": "ee8ee7861413_Sales_Report.zip",
+      "size_bytes": 11067,
+      "created_at": "2026-08-06T19:04:58.755197+00:00",
+      "blob_url": null
+    }
+  ]
+}

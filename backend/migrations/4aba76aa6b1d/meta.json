@@ -1,0 +1,155 @@
+{
+  "migration_id": "4aba76aa6b1d",
+  "file_name": "Inventory_Report_Test.xml",
+  "uploaded_at": "2026-08-06T19:40:16.621914+00:00",
+  "status": "complete",
+  "report_layout_override": {
+    "pages": [
+      {
+        "id": "page_0",
+        "name": "Page1",
+        "displayName": "Page1",
+        "visuals": [
+          {
+            "id": "visual_mshx8080_6",
+            "type": "barChart",
+            "title": "Bar",
+            "x": 24,
+            "y": 24,
+            "width": 380,
+            "height": 280,
+            "z": 0,
+            "locked": false,
+            "hidden": false,
+            "fields": [
+              {
+                "id": "field_mshx8080_3",
+                "table": "Fact_InventoryData",
+                "column": "ProductLine",
+                "isMeasure": false,
+                "role": "dimension"
+              },
+              {
+                "id": "field_mshx8080_4",
+                "table": "Fact_InventoryData",
+                "column": "StockOnHand",
+                "isMeasure": true,
+                "role": "measure"
+              },
+              {
+                "id": "field_mshx8080_5",
+                "table": "Fact_InventoryData",
+                "column": "ReorderLevel",
+                "isMeasure": true,
+                "role": "measure"
+              }
+            ],
+            "sourceCognosVisualId": "visual_1"
+          },
+          {
+            "id": "visual_mshx8080_9",
+            "type": "donutChart",
+            "title": "Stock Value by Warehouse",
+            "x": 598,
+            "y": 24,
+            "width": 320,
+            "height": 280,
+            "z": 1,
+            "locked": false,
+            "hidden": false,
+            "fields": [
+              {
+                "id": "field_mshx8080_7",
+                "table": "Fact_InventoryData",
+                "column": "Warehouse",
+                "isMeasure": false,
+                "role": "dimension"
+              },
+              {
+                "id": "field_mshx8080_8",
+                "table": "Fact_InventoryData",
+                "column": "StockValue",
+                "isMeasure": true,
+                "role": "measure"
+              }
+            ],
+            "sourceCognosVisualId": "visual_2"
+          },
+          {
+            "id": "visual_mshx8080_c",
+            "type": "areaChart",
+            "title": "Area",
+            "x": 24,
+            "y": 428,
+            "width": 380,
+            "height": 280,
+            "z": 2,
+            "locked": false,
+            "hidden": false,
+            "fields": [
+              {
+                "id": "field_mshx8080_a",
+                "table": "Fact_InventoryData",
+                "column": "Week",
+                "isMeasure": false,
+                "role": "dimension"
+              },
+              {
+                "id": "field_mshx8080_b",
+                "table": "Fact_InventoryData",
+                "column": "UnitsReceived",
+                "isMeasure": true,
+                "role": "measure"
+              }
+            ],
+            "sourceCognosVisualId": "visual_3"
+          },
+          {
+            "id": "visual_mshx8080_h",
+            "type": "table",
+            "title": "Table (Query4)",
+            "x": 598,
+            "y": 428,
+            "width": 420,
+            "height": 260,
+            "z": 3,
+            "locked": false,
+            "hidden": false,
+            "fields": [
+              {
+                "id": "field_mshx8080_d",
+                "table": "Fact_InventoryData",
+                "column": "SKU",
+                "isMeasure": false,
+                "role": "attribute"
+              },
+              {
+                "id": "field_mshx8080_e",
+                "table": "Fact_InventoryData",
+                "column": "UnitsInStock",
+                "isMeasure": true,
+                "role": "attribute"
+              },
+              {
+                "id": "field_mshx8080_f",
+                "table": "Fact_InventoryData",
+                "column": "StockValue",
+                "isMeasure": true,
+                "role": "attribute"
+              },
+              {
+                "id": "field_mshx8080_g",
+                "table": "Fact_InventoryData",
+                "column": "DaysUntilStockout",
+                "isMeasure": true,
+                "role": "attribute"
+              }
+            ],
+            "sourceCognosVisualId": "visual_4"
+          }
+        ]
+      }
+    ]
+  },
+  "exports": []
+}

@@ -1,0 +1,31 @@
+{
+  "migration_id": "ee607f4a5077",
+  "file_name": "Sales_Report 3 (1).xml",
+  "uploaded_at": "2026-08-06T18:41:42.319564+00:00",
+  "status": "complete",
+  "report_layout_override": {
+    "report_name": "Sales Summary",
+    "pages": [
+      "Executive Overview",
+      "Regional Breakdown"
+    ],
+    "visual_settings": {
+      "theme": "Dark",
+      "auto_fit": true
+    }
+  },
+  "exports": [
+    {
+      "file_name": "ee607f4a5077_Sales_Report.zip",
+      "size_bytes": 11072,
+      "created_at": "2026-08-06T18:43:10.529804+00:00",
+      "blob_url": null
+    },
+    {
+      "file_name": "ee607f4a5077_Sales_Report.zip",
+      "size_bytes": 11064,
+      "created_at": "2026-08-06T18:56:00.075482+00:00",
+      "blob_url": null
+    }
+  ]
+}

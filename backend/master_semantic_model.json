@@ -1,0 +1,155 @@
+{
+  "tables": {
+    "Fact_SalesData": {
+      "columns": {
+        "Category": {
+          "source_column": "Category",
+          "is_hidden": false,
+          "first_seen_in": "Sales_Report"
+        },
+        "Revenue": {
+          "source_column": "Revenue",
+          "is_hidden": true,
+          "first_seen_in": "Sales_Report"
+        },
+        "Cost": {
+          "source_column": "Cost",
+          "is_hidden": true,
+          "first_seen_in": "Sales_Report"
+        },
+        "Year": {
+          "source_column": "Year",
+          "is_hidden": false,
+          "first_seen_in": "Sales_Report"
+        },
+        "CustomerSegment": {
+          "source_column": "CustomerSegment",
+          "is_hidden": false,
+          "first_seen_in": "Sales_Report"
+        },
+        "Region": {
+          "source_column": "Region",
+          "is_hidden": false,
+          "first_seen_in": "Sales_Report"
+        },
+        "Month": {
+          "source_column": "Month",
+          "is_hidden": false,
+          "first_seen_in": "Sales_Report"
+        },
+        "Product": {
+          "source_column": "Product",
+          "is_hidden": false,
+          "first_seen_in": "Sales_Report"
+        },
+        "Quantity": {
+          "source_column": "Quantity",
+          "is_hidden": true,
+          "first_seen_in": "Sales_Report"
+        },
+        "Profit": {
+          "source_column": "Profit",
+          "is_hidden": true,
+          "first_seen_in": "Sales_Report"
+        }
+      },
+      "measures": {
+        "Revenue": {
+          "dax": "SUM('Fact_SalesData'[Revenue])",
+          "first_seen_in": "Sales_Report",
+          "needs_human_review": false
+        },
+        "Cost": {
+          "dax": "SUM('Fact_SalesData'[Cost])",
+          "first_seen_in": "Sales_Report",
+          "needs_human_review": false
+        },
+        "Quantity": {
+          "dax": "SUM('Fact_SalesData'[Quantity])",
+          "first_seen_in": "Sales_Report",
+          "needs_human_review": false
+        },
+        "Profit": {
+          "dax": "SUM('Fact_SalesData'[Profit])",
+          "first_seen_in": "Sales_Report",
+          "needs_human_review": false
+        }
+      }
+    },
+    "Fact_InventoryData": {
+      "columns": {
+        "ProductLine": {
+          "source_column": "ProductLine",
+          "is_hidden": false,
+          "first_seen_in": "Inventory_Report"
+        },
+        "StockOnHand": {
+          "source_column": "StockOnHand",
+          "is_hidden": true,
+          "first_seen_in": "Inventory_Report"
+        },
+        "ReorderLevel": {
+          "source_column": "ReorderLevel",
+          "is_hidden": true,
+          "first_seen_in": "Inventory_Report"
+        },
+        "StockValue": {
+          "source_column": "StockValue",
+          "is_hidden": true,
+          "first_seen_in": "Inventory_Report"
+        },
+        "UnitsReceived": {
+          "source_column": "UnitsReceived",
+          "is_hidden": true,
+          "first_seen_in": "Inventory_Report"
+        },
+        "UnitsInStock": {
+          "source_column": "UnitsInStock",
+          "is_hidden": true,
+          "first_seen_in": "Inventory_Report"
+        },
+        "DaysUntilStockout": {
+          "source_column": "DaysUntilStockout",
+          "is_hidden": true,
+          "first_seen_in": "Inventory_Report"
+        }
+      },
+      "measures": {
+        "StockOnHand": {
+          "dax": "SUM('Fact_InventoryData'[C])",
+          "first_seen_in": "Inventory_Report",
+          "needs_human_review": false
+        },
+        "ReorderLevel": {
+          "dax": "SUM('Fact_InventoryData'[C])",
+          "first_seen_in": "Inventory_Report",
+          "needs_human_review": false
+        },
+        "StockValue": {
+          "dax": "SUM('Fact_InventoryData'[C])",
+          "first_seen_in": "Inventory_Report",
+          "needs_human_review": false
+        },
+        "UnitsReceived": {
+          "dax": "SUM('Fact_InventoryData'[C])",
+          "first_seen_in": "Inventory_Report",
+          "needs_human_review": false
+        },
+        "UnitsInStock": {
+          "dax": "SUM('Fact_InventoryData'[C])",
+          "first_seen_in": "Inventory_Report",
+          "needs_human_review": false
+        },
+        "DaysUntilStockout": {
+          "dax": "SUM('Fact_InventoryData'[C])",
+          "first_seen_in": "Inventory_Report",
+          "needs_human_review": false
+        }
+      }
+    }
+  },
+  "reports_merged": [
+    "Sales_Report",
+    "Inventory_Report"
+  ]
+}

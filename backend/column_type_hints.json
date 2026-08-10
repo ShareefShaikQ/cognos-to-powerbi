@@ -1,0 +1,19 @@
+{
+  "OrderID": "int64",
+  "OrderDate": "dateTime",
+  "Year": "int64",
+  "Month": "int64",
+  "Region": "string",
+  "Country": "string",
+  "SalesRep": "string",
+  "CustomerSegment": "string",
+  "SalesChannel": "string",
+  "Category": "string",
+  "Product": "string",
+  "Quantity": "int64",
+  "UnitPrice": "double",
+  "DiscountPct": "double",
+  "Revenue": "double",
+  "Cost": "double",
+  "Profit": "double"
+}

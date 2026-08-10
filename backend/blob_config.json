@@ -1,0 +1,12 @@
+{
+  "Fact_SalesData": {
+    "type": "csv",
+    "storage": "azureBlob",
+    "container": "semantic-model-data",
+    "fileName": "sales_data.csv",
+    "blobUrl": "https://cognosmigration.blob.core.windows.net/semantic-model-data/sales_data.csv?sp=r&st=2026-08-04T04:32:18Z&se=2026-08-27T12:47:18Z&spr=https&sv=2026-02-06&sr=b&sig=mYEBwOXZGQ38x6ZGRo2VfLXiwXmtt3aB%2Bqjqr3ZNtZ0%3D",
+    "delimiter": ",",
+    "encoding": 65001,
+    "hasHeaders": true
+  }
+}

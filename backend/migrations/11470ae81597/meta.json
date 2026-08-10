@@ -1,0 +1,125 @@
+{
+  "migration_id": "11470ae81597",
+  "file_name": "Sales_Report 3 (1).xml",
+  "uploaded_at": "2026-08-06T19:23:51.180578+00:00",
+  "status": "complete",
+  "report_layout_override": {
+    "pages": [
+      {
+        "id": "page_0",
+        "name": "Page1",
+        "displayName": "Page1",
+        "visuals": [
+          {
+            "id": "visual_mshwq8sc_36",
+            "type": "columnChart",
+            "title": "Clustered column",
+            "x": 24,
+            "y": 24,
+            "width": 380,
+            "height": 280,
+            "z": 0,
+            "locked": false,
+            "hidden": false,
+            "fields": [
+              {
+                "table": "Fact_SalesData",
+                "column": "Category",
+                "isMeasure": false,
+                "role": "axis",
+                "id": "field_mshwqcpv_3b"
+              },
+              {
+                "table": "Fact_SalesData",
+                "column": "Revenue",
+                "isMeasure": false,
+                "role": "axis",
+                "id": "field_mshwqexb_3c"
+              },
+              {
+                "table": "Fact_SalesData",
+                "column": "Product",
+                "isMeasure": false,
+                "role": "axis",
+                "id": "field_mshwqid6_3d"
+              },
+              {
+                "table": "Fact_SalesData",
+                "column": "Cost",
+                "isMeasure": true,
+                "role": "values",
+                "id": "field_mshwqkqd_3e"
+              }
+            ],
+            "sourceCognosVisualId": "visual_mshwog8d_1k"
+          },
+          {
+            "id": "visual_mshwq8sc_37",
+            "type": "pieChart",
+            "title": "Revenue by Customer Segment",
+            "x": 598,
+            "y": 24,
+            "width": 320,
+            "height": 280,
+            "z": 1,
+            "locked": false,
+            "hidden": false,
+            "fields": [],
+            "sourceCognosVisualId": "visual_mshwog8d_1n"
+          },
+          {
+            "id": "visual_mshwq8sc_38",
+            "type": "lineChart",
+            "title": "Line",
+            "x": 24,
+            "y": 428,
+            "width": 380,
+            "height": 280,
+            "z": 2,
+            "locked": false,
+            "hidden": false,
+            "fields": [
+              {
+                "table": "Fact_SalesData",
+                "column": "Quantity",
+                "isMeasure": true,
+                "role": "values",
+                "id": "field_mshwqopc_3f"
+              },
+              {
+                "table": "Fact_SalesData",
+                "column": "Profit",
+                "isMeasure": true,
+                "role": "values",
+                "id": "field_mshwqqtw_3g"
+              },
+              {
+                "table": "Fact_SalesData",
+                "column": "Month",
+                "isMeasure": false,
+                "role": "axis",
+                "id": "field_mshwqsnz_3h"
+              }
+            ],
+            "sourceCognosVisualId": "visual_mshwog8d_1q"
+          },
+          {
+            "id": "visual_mshwq8sc_39",
+            "type": "table",
+            "title": "Table (Query4)",
+            "x": 598,
+            "y": 428,
+            "width": 420,
+            "height": 260,
+            "z": 3,
+            "locked": false,
+            "hidden": false,
+            "fields": [],
+            "sourceCognosVisualId": "visual_mshwog8d_1v"
+          }
+        ]
+      }
+    ]
+  },
+  "exports": []
+}

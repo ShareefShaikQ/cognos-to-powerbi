@@ -1,0 +1,15 @@
+{
+  "_comment": "This file is intentionally EMPTY by default. table_mapping.py classifies fact vs dimension tables dynamically from each report's own structure (aggregate types), so it works the same for a sales report, an HR report, a finance report, etc. -- no domain-specific entries needed here.",
+
+  "_when_to_use_this_file": "Only add an entry below when the automatic classification gets a SPECIFIC case wrong (e.g. your data team says a segment named 'Returns' should map to 'Fact_Returns' not 'Dim_Returns' for some structural reason the heuristic can't see) -- not as a general practice.",
+
+  "default_fact_table": "Fact_Unknown",
+
+  "segment_overrides": {
+    "_comment": "segment_name -> exact Power BI table name. Overrides the automatic Fact_/Dim_ classification for that one segment, for every report."
+  },
+
+  "column_overrides": {
+    "_comment": "data_item_name -> exact Power BI table name. Overrides at the single-column level, for edge cases segment_overrides is too broad for."
+  }
+}

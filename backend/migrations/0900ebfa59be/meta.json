@@ -1,0 +1,15 @@
+{
+  "migration_id": "0900ebfa59be",
+  "file_name": "Sales_Reporting.xml",
+  "uploaded_at": "2026-08-10T06:05:12.604122+00:00",
+  "status": "complete",
+  "report_layout_override": null,
+  "exports": [],
+  "powerbi_deployment": {
+    "workspace_id": "28bb18db-c3f1-4f04-a6b8-95b3276e911b",
+    "semantic_model_id": "af20cf72-bb7a-474c-950b-a67fc064b312",
+    "report_id": "ce7263c4-a95f-4281-9fb2-2ffa4e417895",
+    "embed_mode": "edit",
+    "deployed_at": "2026-08-10T06:56:56.021342"
+  }
+}
